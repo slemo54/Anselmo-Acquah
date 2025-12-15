@@ -47,6 +47,30 @@ document.addEventListener('DOMContentLoaded', function() {
     // --- SCROLL FADE-IN ANIMATION ---
     const sections = document.querySelectorAll('section:not(.hero)');
 
+    // --- NAVIGATION VISIBILITY ---
+    const nav = document.querySelector('.main-nav');
+    const heroSection = document.querySelector('.hero');
+
+    const navObserverOptions = {
+        root: null,
+        threshold: 0,
+        rootMargin: "-100px 0px 0px 0px"
+    };
+
+    const navObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) {
+                nav.classList.add('visible');
+            } else {
+                nav.classList.remove('visible');
+            }
+        });
+    }, navObserverOptions);
+
+    if (heroSection) {
+        navObserver.observe(heroSection);
+    }
+
     const observerOptions = {
         root: null,
         rootMargin: '0px',
@@ -66,4 +90,6 @@ document.addEventListener('DOMContentLoaded', function() {
         observer.observe(section);
     });
 
+    // --- ICON REPLACEMENT ---
+    feather.replace();
 });

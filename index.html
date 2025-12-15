@@ -8,8 +8,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
 </head>
 <body>
+
+    <nav class="main-nav">
+        <div class="container">
+            <a href="#about">Chi sono</a>
+            <a href="#skills">Competenze</a>
+            <a href="#experience">Esperienza</a>
+            <a href="#contact">Contatti</a>
+        </div>
+    </nav>
 
     <header class="hero">
         <div class="container">
@@ -34,7 +44,7 @@
                 <h2>Cosa so fare</h2>
                 <div class="skills-grid">
                     <div class="skill-card">
-                        <h3>Sviluppo Web</h3>
+                        <h3><i data-feather="code"></i>Sviluppo Web</h3>
                         <ul>
                             <li>HTML, CSS, JavaScript</li>
                             <li>WordPress avanzato (Divi, custom layout, performance)</li>
@@ -43,7 +53,7 @@
                         </ul>
                     </div>
                     <div class="skill-card">
-                        <h3>Automazione & Tool</h3>
+                        <h3><i data-feather="zap"></i>Automazione & Tool</h3>
                         <ul>
                             <li>Make.com (workflow, integrazioni, riduzione task manuali)</li>
                             <li>API (integrazioni, debug)</li>
@@ -51,7 +61,7 @@
                         </ul>
                     </div>
                     <div class="skill-card">
-                        <h3>IT & Supporto</h3>
+                        <h3><i data-feather="hard-drive"></i>IT & Supporto</h3>
                         <ul>
                             <li>Troubleshooting hardware e software</li>
                             <li>Gestione ambienti di lavoro</li>
@@ -135,13 +145,13 @@
 
     <footer id="contact" class="contact">
         <div class="container">
-            <h2>Parliamo</h2>
-            <p>📍 Verona, Italia</p>
-            <p>✉️ <a href="mailto:anselmo.acquah54@gmail.com">anselmo.acquah54@gmail.com</a></p>
+            <h2>Interessato a collaborare?</h2>
+            <p>Sono sempre disponibile per nuove opportunità e sfide interessanti.</p>
+            <a href="mailto:anselmo.acquah54@gmail.com" class="cta-button">Contattami via Email</a>
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/anselmo-acquah/" target="_blank">LinkedIn</a>
-                <a href="https://codepen.io/Slemook000" target="_blank">CodePen</a>
-                <a href="https://github.com/slemo54" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/anselmo-acquah/" target="_blank" rel="noopener noreferrer" aria-label="Profilo LinkedIn di Anselmo Acquah"><i data-feather="linkedin"></i></a>
+                <a href="https://codepen.io/Slemook000" target="_blank" rel="noopener noreferrer" aria-label="Profilo CodePen di Anselmo Acquah"><i data-feather="codepen"></i></a>
+                <a href="https://github.com/slemo54" target="_blank" rel="noopener noreferrer" aria-label="Profilo GitHub di Anselmo Acquah"><i data-feather="github"></i></a>
             </div>
         </div>
     </footer>
