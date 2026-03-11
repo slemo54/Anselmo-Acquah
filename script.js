@@ -10,6 +10,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const deletingSpeed = 60;
     const delayBetweenRoles = 1500;
 
+    // Create cursor element once to avoid DOM reparsing on every keystroke
+    const cursorSpan = document.createElement('span');
+    cursorSpan.className = 'cursor';
+
     function type() {
         const currentRole = roles[roleIndex];
         let displayText = '';
@@ -22,8 +26,9 @@ document.addEventListener('DOMContentLoaded', function() {
             charIndex++;
         }
 
+        // Efficient DOM update: only update textContent, cursor stays in place
         roleElement.textContent = displayText;
-        roleElement.innerHTML += '<span class="cursor"></span>'; // Aggiungi cursore
+        roleElement.appendChild(cursorSpan);
 
         let speed = isDeleting ? deletingSpeed : typingSpeed;
 
