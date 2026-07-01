@@ -1,89 +1,40 @@
-# Plasmo AI
+# Anselmo Acquah - Personal Portfolio
 
-Web app italiana per la generazione di video cinematografici con intelligenza artificiale. Basata su Google Veo 3.1 e costruita con Next.js, Supabase e Tailwind CSS.
+This repository contains the source code for my personal portfolio website, showcasing my skills, experience, and projects as a Web Developer Junior and IT Specialist.
 
-## 🚀 Caratteristiche
+## 🚀 Overview
 
-- **Generazione Video AI**: Crea video da testo, fotogrammi chiave o immagini di riferimento
-- **Qualità Professionale**: Supporto per 720p, 1080p e 4K
-- **Sistema Crediti**: Gestione crediti per le generazioni
-- **Autenticazione Completa**: Login/Registrazione con Supabase Auth
-- **Storico Video**: Salva e consulta tutti i video generati
-- **UI Moderna**: Design dark mode responsive e intuitivo
-- **Completamente in Italiano**
+The website is a static, single-page application built with vanilla web technologies, focusing on performance, accessibility, and a clean user experience. It features a modern dark theme and subtle animations.
 
 ## 🛠️ Tech Stack
 
-- **Framework**: [Next.js 15](https://nextjs.org/) con App Router
-- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-- **Database**: [Supabase](https://supabase.com/) (PostgreSQL + Auth + Storage)
-- **AI**: [Google GenAI](https://ai.google.dev/) (Veo 3.1)
-- **Icons**: [Lucide React](https://lucide.dev/)
-- **TypeScript**: Per type safety
+- **HTML5**: Semantic markup for structure and accessibility.
+- **CSS3**: Custom styling, CSS Grid/Flexbox for layout, responsive design (mobile-first approach).
+- **JavaScript**: Vanilla JS for interactivity (typing animation, scroll fade-in effects, sticky navigation).
+- **Feather Icons**: Minimalist open-source icons.
+- **Fonts**: 'Inter' for body text and 'Space Grotesk' for headings.
 
-## 📁 Struttura Progetto
+## ✨ Features
 
-```
-plasmo-ai/
-├── app/                    # Next.js App Router
-│   ├── api/               # API Routes
-│   │   └── generate-video/# Endpoint generazione video
-│   ├── auth/callback/     # Callback OAuth
-│   ├── dashboard/         # Dashboard principale (studio)
-│   ├── storico/          # Storico video
-│   ├── login/            # Pagina login/registrazione
-│   ├── globals.css       # Stili globali
-│   ├── layout.tsx        # Root layout
-│   └── page.tsx          # Landing page
-├── components/
-│   ├── studio/           # Componenti studio video
-│   │   ├── prompt-form.tsx
-│   │   └── video-result.tsx
-│   ├── ui/               # Componenti UI riutilizzabili
-│   │   ├── button.tsx
-│   │   ├── card.tsx
-│   │   ├── icons.tsx
-│   │   └── input.tsx
-│   └── navbar.tsx        # Navbar con auth
-├── lib/
-│   └── supabase.ts       # Client Supabase
-├── types/
-│   ├── index.ts          # Tipi TypeScript
-│   └── database.ts       # Tipi Supabase
-├── .env.local.example    # Template variabili ambiente
-├── next.config.ts
-├── package.json
-├── tailwind.config.ts
-└── tsconfig.json
-```
+- **Responsive Design**: Adapts seamlessly to different screen sizes.
+- **Dark Theme**: A modern aesthetic with an electric blue accent.
+- **Subtle Animations**:
+  - Typing effect in the hero section.
+  - Fade-in-on-scroll effects using the IntersectionObserver API.
+  - Sticky navigation header with a backdrop blur effect.
+- **Accessibility**: Includes `prefers-reduced-motion` support and `aria-label` attributes for icon-based links.
+- **Performance Optimized**: Render-blocking scripts deferred for faster page loads.
 
-## 🚀 Deploy
+## 📁 Project Structure
 
-Vedi `DEPLOY-GUIDE.md` per istruzioni dettagliate.
+- `index.html`: The main markup file.
+- `style.css`: All styling rules.
+- `script.js`: Client-side logic for animations and interactivity.
 
-### Variabili Env richieste:
-
-```env
-NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
-SUPABASE_SERVICE_ROLE_KEY=
-GOOGLE_AI_API_KEY=
-```
-
-## 💰 Costi Crediti
-
-| Risoluzione | Costo |
-|-------------|-------|
-| 720p | 10 crediti |
-| 1080p | 15 crediti |
-| 4K | 20 crediti |
-
-8 crediti gratis per nuovi utenti.
-
-## 📄 Licenza
+## 📄 License
 
 MIT License
 
 ---
 
-Fatto con ❤️ in Italia 🇮🇹
+Built by Anselmo Acquah
